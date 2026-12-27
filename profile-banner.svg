@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Vivek Sonar</title>
+  <desc id="desc">Infrastructure, tools, and experiments. A lime signal trace runs across a navy grid.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101A31"/>
+      <stop offset="1" stop-color="#08101F"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#8EA9D4" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#8EA9D4" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#8EA9D4" stop-opacity=".25"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#fff" stroke-width="1"/>
+    </pattern>
+    <mask id="grid-mask"><path d="M520 17h663v316H520z" fill="url(#fade)"/></mask>
+    <linearGradient id="area" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#CBFB75" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#CBFB75" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="348" rx="22" fill="url(#background)" stroke="#334464" stroke-width="2"/>
+  <path d="M520 17h663v316H520z" fill="url(#grid)" mask="url(#grid-mask)"/>
+  <path d="M686 254h441" fill="none" stroke="#627698" stroke-width="1" stroke-dasharray="4 7"/>
+  <path d="M686 224h54l20-23h35l19 23h28l46-80 35 44h35l44-71 37 32h44l44-59v164H686z" fill="url(#area)"/>
+  <path d="M686 224h54l20-23h35l19 23h28l46-80 35 44h35l44-71 37 32h44l44-59" fill="none" stroke="#CBFB75" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#101A31" stroke="#CBFB75" stroke-width="3">
+    <circle cx="686" cy="224" r="5"/>
+    <circle cx="888" cy="144" r="5"/>
+    <circle cx="1127" cy="90" r="7"/>
+  </g>
+  <path d="M70 70h56" stroke="#CBFB75" stroke-width="4" stroke-linecap="round"/>
+  <text x="66" y="177" font-family="Arial, Helvetica, sans-serif" font-size="88" font-weight="700" letter-spacing="-4" fill="#F6F8FF">Vivek Sonar</text>
+  <text x="70" y="227" font-family="Arial, Helvetica, sans-serif" font-size="31" fill="#B9C7E2">Infrastructure, tools, and experiments</text>
+  <text x="71" y="290" font-family="monospace" font-size="22" fill="#CBFB75">@viveksonar</text>
+</svg>
